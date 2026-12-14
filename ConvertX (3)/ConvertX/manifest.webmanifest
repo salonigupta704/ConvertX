@@ -1,0 +1,20 @@
+{
+  "name": "ConvertX - Smart Unit & Currency Converter",
+  "short_name": "ConvertX",
+  "description": "Unit and currency converter with live rates, voice input, calculators and 10 languages.",
+  "start_url": "index.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6fa",
+  "theme_color": "#4f46e5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Converter", "url": "converter.php" },
+    { "name": "Calculators", "url": "calculators.php" },
+    { "name": "Favorites", "url": "favorites.php" }
+  ]
+}
